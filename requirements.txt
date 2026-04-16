@@ -1,0 +1,3 @@
+# Blackjack simulation — minimal deps for now (training/plots).
+numpy>=1.24
+matplotlib>=3.7
